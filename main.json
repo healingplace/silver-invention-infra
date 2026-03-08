@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "eastus"
+    },
+    "namePrefix": {
+      "value": "docup"
+    },
+    "imageTag": {
+      "value": "latest"
+    },
+    "frontendImageName": {
+      "value": "document-uploader-frontend"
+    },
+    "apiImageName": {
+      "value": "document-uploader-api"
+    },
+    "documentContainerName": {
+      "value": "documents"
+    },
+    "auth0Domain": {
+      "value": "https://<your-tenant>.auth0.com"
+    },
+    "auth0Audience": {
+      "value": "https://your-api-identifier"
+    },
+    "auth0ClientId": {
+      "value": "<your-auth0-client-id>"
+    },
+    "frontendCpu": {
+      "value": 1
+    },
+    "frontendMemory": {
+      "value": "2Gi"
+    },
+    "apiCpu": {
+      "value": 1
+    },
+    "apiMemory": {
+      "value": "2Gi"
+    },
+    "frontendTargetPort": {
+      "value": 80
+    },
+    "apiTargetPort": {
+      "value": 8080
+    },
+    "frontendMinReplicas": {
+      "value": 1
+    },
+    "frontendMaxReplicas": {
+      "value": 3
+    },
+    "apiMinReplicas": {
+      "value": 1
+    },
+    "apiMaxReplicas": {
+      "value": 3
+    }
+  }
+}
